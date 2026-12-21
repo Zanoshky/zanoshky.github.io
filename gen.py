@@ -3,7 +3,7 @@ P="https://play.google.com/store/apps/details?id=com.zanoshky."
 A=[
 ("Chess Pass","chess-pass-app","chesspass","An offline chess opening and trap trainer for club players, with a plain reason for every move.","Free, with an optional one time Pro (2.49 EUR)."),
 ("Alpen Pass","alpen-pass-app","alpenpass","Practice for the Austrian citizenship test, with study chapters, word cards and practice questions.","Free study chapters, with an optional one time Pro (9.99 EUR)."),
-("Helm Pass","helm-pass-app","helmpass","A study app for the Croatian boat licence B exam, with oral questions, chart tasks and knots.","Study pages free, with Pro as one payment."),
+("Helm Pass","helm-pass-app","helmpass","A study app for the Croatian boat licence B exam, with oral questions, chart tasks and knots.","Study pages free, with a one time Pro (9.99 EUR)."),
 ("First Flow","first-flow-app","firstflow","Gentle beginner yoga with 20 poses, a breath ring, soft singing bowls and a warm voice.","Free, with a one time Pro."),
 ("Hush Hour","hush-hour-app","hushhour","A white noise and sleep sound app with real recordings, a sleep timer with fade and no ads.","Free, with an optional one time Pro."),
 ("Netglow","netglow-app","netglow","A Wi-Fi scanner that shows who is on your network and runs a camera check.","Free scans, with a one time Pro (4.99 EUR)."),
@@ -20,9 +20,10 @@ A=[
 ("Bookglow","bookglow-app","bookglow","Reads your books, feeds and podcasts, or reads them aloud, with no account, no ads and no tracking.","Free, with an optional Insider plan."),
 ("Pawn Parlor","pawn-parlor-app","pawnparlor","Board and card games in one app, with no ads, no coins and no energy bars.","Free against bots, online play needs a subscription."),
 ]
+IOS={"helmpass":"https://apps.apple.com/app/helm-pass/id6836533922","alpenpass":"https://apps.apple.com/app/id6847225519","bookglow":"https://apps.apple.com/app/id6847988377"}
 e=html.escape
-rows="".join(f'''      <li class="app"><h2>{e(n)}</h2><p>{e(d)} {e(pr)} For Android 10 and up.</p><p class="links"><a href="https://zanoshky.github.io/{r}/">User guide</a> <a href="{P}{pk}">Get it on Google Play</a></p></li>\n''' for n,r,pk,d,pr in A)
-ld=[{"@type":"ListItem","position":i+1,"item":{"@type":"SoftwareApplication","name":n,"operatingSystem":"Android 10 or later","url":P+pk}} for i,(n,r,pk,d,pr) in enumerate(A)]
+rows="".join(f'''      <li class="app"><h2>{e(n)}</h2><p>{e(d)} {e(pr)} For Android 10 and up{' and iPhone' if pk in IOS else ''}.</p><p class="links"><a href="https://zanoshky.github.io/{r}/">User guide</a> <a href="{P}{pk}">Get it on Google Play</a>{(' <a href="'+IOS[pk]+'">Download on the App Store</a>') if pk in IOS else ''}</p></li>\n''' for n,r,pk,d,pr in A)
+ld=[{"@type":"ListItem","position":i+1,"item":{"@type":"SoftwareApplication","name":n,"operatingSystem":"Android 10 or later"+(", iOS" if pk in IOS else ""),"url":P+pk,**({"sameAs":IOS[pk]} if pk in IOS else {})}} for i,(n,r,pk,d,pr) in enumerate(A)]
 person={"@context":"https://schema.org","@type":"Person","name":"Marko Zanoški","url":"https://zanoski.com","sameAs":["https://play.google.com/store/apps/dev?id=8065999948257751477"]}
 T="Android apps by Marko Zanoški"
 D="Android apps by Marko Zanoški, an independent developer in Austria. One line, the price model and the guide for each app on Google Play."
