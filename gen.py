@@ -26,7 +26,7 @@ rows="".join(f'''      <li class="app"><h2>{e(n)}</h2><p>{e(d)} {e(pr)} For Andr
 ld=[{"@type":"ListItem","position":i+1,"item":{"@type":"SoftwareApplication","name":n,"operatingSystem":"Android 10 or later"+(", iOS" if pk in IOS else ""),"url":P+pk,**({"sameAs":IOS[pk]} if pk in IOS else {})}} for i,(n,r,pk,d,pr) in enumerate(A)]
 person={"@context":"https://schema.org","@type":"Person","name":"Marko Zanoški","url":"https://zanoski.com","sameAs":["https://play.google.com/store/apps/dev?id=8065999948257751477"]}
 T="Android apps by Marko Zanoški"
-D="Android apps by Marko Zanoški, an independent developer in Austria. One line, the price model and the guide for each app on Google Play."
+D="Android apps by Marko Zanoški, an independent developer in Croatia. One line, the price model and the guide for each app on Google Play."
 page=f'''<!doctype html>
 <html lang="en">
 <head>
@@ -63,7 +63,7 @@ page=f'''<!doctype html>
   <div class="wrap">
     <p class="kicker">Guides</p>
     <h1>{T}</h1>
-    <p class="lede">Marko Zanoški is an independent developer in Austria who makes Android apps. Each app below has a user guide and a Google Play page. See also <a href="https://zanoski.com">zanoski.com</a> and the <a href="https://play.google.com/store/apps/dev?id=8065999948257751477">developer page on Google Play</a>.</p>
+    <p class="lede">Marko Zanoški is an independent developer in Croatia who makes Android apps. Each app below has a user guide and a Google Play page. See also <a href="https://zanoski.com">zanoski.com</a> and the <a href="https://play.google.com/store/apps/dev?id=8065999948257751477">developer page on Google Play</a>.</p>
     <ul class="apps">
 {rows}    </ul>
   </div>
