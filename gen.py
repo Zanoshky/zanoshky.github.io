@@ -16,7 +16,8 @@ A=[
 ("Hyprtile","hyprtile-launcher","hyprtile","A launcher that turns your home screen into a tiling Linux desktop, with 40 themes.","Paid once (2.49 EUR), with optional Pro and Insider."),
 ("Keyglow","keyglow-keyboard","keyglow","A keyboard with glowing RGB keys that follows your Phosphor or Hyprtile theme.","Free, with an optional one time Pro."),
 ("Steward","steward-app","steward","A flight tracker that keeps your gate and times live on the lock screen.","Subscription or flight packs, 3 days free."),
-("Skellybon: Run","skellybon-app","runskellybonrun","A spooky endless runner: jump, slide, dodge and collect candy with one hand.","Free, no ads."),
+("Skellybon Run: Skeleton Runner","skellybon-app","runskellybonrun","A spooky endless runner: jump, slide, dodge and collect candy with one hand.","Free, no ads."),
+("Bookglow","bookglow-app","bookglow","Reads your books, feeds and podcasts, or reads them aloud, with no account, no ads and no tracking.","Free, with an optional Insider plan."),
 ("Pawn Parlor","pawn-parlor-app","pawnparlor","Board and card games in one app, with no ads, no coins and no energy bars.","Free against bots, online play needs a subscription."),
 ]
 e=html.escape

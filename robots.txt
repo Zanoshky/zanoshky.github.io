@@ -4,6 +4,8 @@ Allow: /
 Sitemap: https://zanoshky.github.io/sitemap.xml
 Sitemap: https://zanoshky.github.io/chess-pass-app/sitemap.xml
 Sitemap: https://zanoshky.github.io/alpen-pass-app/sitemap.xml
+Sitemap: https://zanoshky.github.io/helm-pass-app/sitemap.xml
+Sitemap: https://zanoshky.github.io/first-flow-app/sitemap.xml
 Sitemap: https://zanoshky.github.io/hush-hour-app/sitemap.xml
 Sitemap: https://zanoshky.github.io/netglow-app/sitemap.xml
 Sitemap: https://zanoshky.github.io/firewall-app/sitemap.xml
@@ -16,4 +18,5 @@ Sitemap: https://zanoshky.github.io/hyprtile-launcher/sitemap.xml
 Sitemap: https://zanoshky.github.io/keyglow-keyboard/sitemap.xml
 Sitemap: https://zanoshky.github.io/steward-app/sitemap.xml
 Sitemap: https://zanoshky.github.io/skellybon-app/sitemap.xml
+Sitemap: https://zanoshky.github.io/bookglow-app/sitemap.xml
 Sitemap: https://zanoshky.github.io/pawn-parlor-app/sitemap.xml
