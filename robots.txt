@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zanoshky.github.io/sitemap.xml
+Sitemap: https://zanoshky.github.io/chess-pass-app/sitemap.xml
+Sitemap: https://zanoshky.github.io/hush-hour-app/sitemap.xml
+Sitemap: https://zanoshky.github.io/netglow-app/sitemap.xml
+Sitemap: https://zanoshky.github.io/hyprtile-launcher/sitemap.xml
