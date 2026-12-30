@@ -1,0 +1,32 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.zanoshky.hyprtile",
+   "sha256_cert_fingerprints": [
+    "21:A6:1C:5A:70:43:31:40:6A:4F:FE:19:B1:ED:C6:4E:7B:47:A5:52:F7:1C:DC:E5:C9:74:57:7A:F2:C0:A4:C9",
+    "7F:92:27:CB:86:B2:DF:64:88:22:E4:E5:56:F6:A7:E9:6E:9F:FC:1D:4A:EA:FC:76:09:6B:7A:9F:A5:E0:EA:9A",
+    "01:79:B6:C8:E6:F3:9E:68:8C:20:2D:AF:21:5F:BC:97:0D:D3:7F:EB:27:DD:8B:D5:9C:6D:F8:91:E1:DD:03:CA",
+    "32:57:D5:99:A4:9D:2C:96:1A:47:1C:A9:84:3F:59:D3:41:A4:05:88:45:83:FC:08:7D:F4:23:7B:73:3B:BD:6D"
+   ]
+  }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.zanoshky.phosphor",
+   "sha256_cert_fingerprints": [
+    "21:60:8F:CD:05:1B:7C:84:F0:C4:2F:8D:56:6C:99:F2:28:C1:3B:71:53:9B:5C:85:32:29:57:6F:7E:97:D2:30",
+    "89:E2:D7:7A:8A:FF:6A:9D:39:C8:AA:8B:35:B7:C3:7F:46:46:88:8F:EF:AC:32:56:1E:07:F9:1E:FC:91:96:01",
+    "74:23:D0:3D:DF:80:45:16:38:3E:0F:0D:66:17:C7:87:FF:6C:2B:19:E1:86:9F:75:7E:36:AD:C4:B2:0D:3A:76",
+    "32:57:D5:99:A4:9D:2C:96:1A:47:1C:A9:84:3F:59:D3:41:A4:05:88:45:83:FC:08:7D:F4:23:7B:73:3B:BD:6D"
+   ]
+  }
+ }
+]
