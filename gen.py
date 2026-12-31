@@ -8,6 +8,7 @@ A=[
 ("Hush Hour","hush-hour-app","hushhour","A white noise and sleep sound app with real recordings, a sleep timer with fade and no ads.","Free, with an optional one time Pro."),
 ("Netglow","netglow-app","netglow","A Wi-Fi scanner that shows who is on your network and runs a camera check.","Free scans, with a one time Pro (4.99 EUR)."),
 ("Firewall","firewall-app","firewall","A firewall for Android that needs no root, with tracker blocking, DNS over HTTPS and a log of every lookup.","Free, with optional Pro and Insider purchases."),
+("Tuneglow","tuneglow-app","tuneglow","An equalizer that finds the app that plays and sets film, music, podcast or game sound by itself.","Free, with an optional one time Pro and Insider."),
 ("Fileglow","fileglow-app","fileglow","A private file manager for phones and tablets with no ads, no account and no tracking.","Free, with an optional Pro for the power tools."),
 ("Bloat Ban","bloat-ban-app","bloatban","Removes the apps that came with your phone, with no root, and tells you if they come back.","Free, with a one time Pro."),
 ("Pure Peek","pure-peek-app","purepeek","An offline file viewer that opens photos, PDF, CSV, Excel, code, archives and more.","Free to view every file, with Pro for the tools."),
