@@ -13,7 +13,7 @@ A=[
 ("Pure Peek","pure-peek-app","purepeek","An offline file viewer that opens photos, PDF, CSV, Excel, code, archives and more.","Free to view every file, with Pro for the tools."),
 ("Neat Nest","neat-nest-app","neatnest","A JSON viewer, formatter and text editor.","Free to open and edit, with Pro as one payment."),
 ("Phosphor","phosphor-launcher","phosphor","A home screen drawn as a glowing retro terminal, with a pixel clock, weather and system gauges.","Paid once, with optional Pro and Insider."),
-("Hyprtile","hyprtile-launcher","hyprtile","A launcher that turns your home screen into a tiling Linux desktop, with 40 themes.","Paid once (2.49 EUR), with optional Pro and Insider."),
+("Hyprtile","hyprtile-launcher","hyprtile","A launcher that turns your home screen into a tiling Linux desktop, with 40 themes.","Free, with an optional one time Pro and Insider."),
 ("Keyglow","keyglow-keyboard","keyglow","A keyboard with glowing RGB keys that follows your Phosphor or Hyprtile theme.","Free, with an optional one time Pro."),
 ("Steward","steward-app","steward","A flight tracker that keeps your gate and times live on the lock screen.","Subscription or flight packs, 3 days free."),
 ("Skellybon Run: Skeleton Runner","skellybon-app","runskellybonrun","A spooky endless runner: jump, slide, dodge and collect candy with one hand.","Free, no ads."),
