@@ -10,6 +10,7 @@ Sitemap: https://zanoshky.github.io/hush-hour-app/sitemap.xml
 Sitemap: https://zanoshky.github.io/netglow-app/sitemap.xml
 Sitemap: https://zanoshky.github.io/firewall-app/sitemap.xml
 Sitemap: https://zanoshky.github.io/tuneglow-app/sitemap.xml
+Sitemap: https://zanoshky.github.io/pingglow-app/sitemap.xml
 Sitemap: https://zanoshky.github.io/fileglow-app/sitemap.xml
 Sitemap: https://zanoshky.github.io/bloat-ban-app/sitemap.xml
 Sitemap: https://zanoshky.github.io/pure-peek-app/sitemap.xml
